@@ -1,6 +1,6 @@
-TeachShare  Educational Content Marketplace Smart Contract
+SkillMint  Educational Content Marketplace Smart Contract
 
-TeachShare is a decentralized marketplace built on the Stacks blockchain that enables teachers to monetize their educational content through smart contracts with automatic royalty distribution.
+SkillMint is a decentralized marketplace built on the Stacks blockchain that enables teachers to monetize their educational content through smart contracts with automatic royalty distribution.
 
  Overview
 
